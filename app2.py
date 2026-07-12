@@ -7,4 +7,4 @@ print(phrase.replace("Giraffe", "Elephant"))
 # Specifies the number of characters that are in the string
 print(len(phrase))
 print(phrase)
-
+ 

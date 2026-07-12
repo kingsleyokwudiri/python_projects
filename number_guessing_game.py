@@ -37,3 +37,6 @@ while play_again == "yes":
             print("😢 Game over! The number was:", secret_number)
 
     play_again = input("Do you want to play again? (yes/no): ").lower()
+    if play_again == 'no':
+        print("Closing...")
+
