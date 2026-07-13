@@ -32,6 +32,6 @@ while play_again == "yes":
             print("Computer wins!!! Remaining attempts: " + remaining_attempts)
 
         play_again = input("Do you want to play again? (yes/no): ").lower()
-        if (play_again == 'no'):
+        if play_again == 'no':
             print('Closing game...')
             
