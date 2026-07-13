@@ -1,16 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="b78111f5-5437-4221-ae07-19af93b084ff" name="Changes" comment="" />
+    <list default="true" id="b78111f5-5437-4221-ae07-19af93b084ff" name="Changes" comment="removed redundant parentheses">
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/class.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/functions.py" beforeDir="false" afterPath="$PROJECT_DIR$/functions.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tuples.py" beforeDir="false" afterPath="$PROJECT_DIR$/tuples.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 5
-}]]></component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
   <component name="ProjectId" id="35I10dFgKkmrdVZ4woodVJbCISO" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.app2.executor": "Run",
+    "Python.class.executor": "Run",
+    "Python.exponent_function.executor": "Run",
+    "Python.forloop.executor": "Run",
+    "Python.functions.executor": "Run",
+    "Python.game1.executor": "Run",
+    "Python.guessing.executor": "Run",
+    "Python.lists_nestedloops.executor": "Run",
+    "Python.number_guessing_game.executor": "Run",
+    "Python.reading_files.executor": "Run",
+    "Python.translator.executor": "Run",
+    "Python.try_except.executor": "Run",
+    "Python.tuples.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/MRS VERO/Desktop/king/code_projects/python_projects"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-b3d66beaba9a-c6efb3732140-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.26199.168" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="b78111f5-5437-4221-ae07-19af93b084ff" name="Changes" comment="" />
@@ -20,6 +74,75 @@
       <updated>1762782663985</updated>
       <workItem from="1762782663985" duration="111000" />
     </task>
+    <task id="LOCAL-00001" summary="created a function that raises an number to the power of the second number, created a guessing game">
+      <option name="closed" value="true" />
+      <created>1783874557956</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1783874557956</updated>
+    </task>
+    <task id="LOCAL-00002" summary="built a translator that replaces all vowels in a phrase with another letter">
+      <option name="closed" value="true" />
+      <created>1783877560568</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1783877560568</updated>
+    </task>
+    <task id="LOCAL-00003" summary="added .lower()">
+      <option name="closed" value="true" />
+      <created>1783877657480</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1783877657480</updated>
+    </task>
+    <task id="LOCAL-00004" summary="made upper case letters in the phrase to stay as upper case letters">
+      <option name="closed" value="true" />
+      <created>1783877770778</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1783877770778</updated>
+    </task>
+    <task id="LOCAL-00005" summary="commit message">
+      <option name="closed" value="true" />
+      <created>1783888413111</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1783888413111</updated>
+    </task>
+    <task id="LOCAL-00006" summary="removed redundant parentheses">
+      <option name="closed" value="true" />
+      <created>1783937930515</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1783937930515</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="created a function that raises an number to the power of the second number, created a guessing game" />
+    <MESSAGE value="built a translator that replaces all vowels in a phrase with another letter" />
+    <MESSAGE value="added .lower()" />
+    <MESSAGE value="made upper case letters in the phrase to stay as upper case letters" />
+    <MESSAGE value="commit message" />
+    <MESSAGE value="removed redundant parentheses" />
+    <option name="LAST_COMMIT_MESSAGE" value="removed redundant parentheses" />
   </component>
 </project>

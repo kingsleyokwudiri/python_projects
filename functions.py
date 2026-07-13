@@ -6,7 +6,7 @@ def say_hi(name, age):
 # def defines the user defined function object
 
 print("Top")
-say_hi("Mike", 35.8)
+say_hi("Mike", 35)
 say_hi("Steve", 70)
 say_hi("John", 44)
 
