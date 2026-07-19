@@ -4,12 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b78111f5-5437-4221-ae07-19af93b084ff" name="Changes" comment="removed redundant parentheses">
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/class.py" afterDir="false" />
+    <list default="true" id="b78111f5-5437-4221-ae07-19af93b084ff" name="Changes" comment="learned how to create new files with Python">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/employees1.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modules.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/functions.py" beforeDir="false" afterPath="$PROJECT_DIR$/functions.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tuples.py" beforeDir="false" afterPath="$PROJECT_DIR$/tuples.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,7 +54,8 @@
     "RunOnceActivity.git.unshallow": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "main",
-    "last_opened_file_path": "C:/Users/MRS VERO/Desktop/king/code_projects/python_projects"
+    "last_opened_file_path": "C:/Users/MRS VERO/Desktop/king/code_projects/python_projects",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
   }
 }]]></component>
   <component name="SharedIndexes">
@@ -122,7 +122,31 @@
       <option name="project" value="LOCAL" />
       <updated>1783937930515</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="learned how to append data to other files">
+      <option name="closed" value="true" />
+      <created>1784493086981</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1784493086981</updated>
+    </task>
+    <task id="LOCAL-00008" summary="learned how to overwrite the data in other files">
+      <option name="closed" value="true" />
+      <created>1784493267627</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1784493267627</updated>
+    </task>
+    <task id="LOCAL-00009" summary="learned how to create new files with Python">
+      <option name="closed" value="true" />
+      <created>1784493372335</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1784493372335</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -143,6 +167,9 @@
     <MESSAGE value="made upper case letters in the phrase to stay as upper case letters" />
     <MESSAGE value="commit message" />
     <MESSAGE value="removed redundant parentheses" />
-    <option name="LAST_COMMIT_MESSAGE" value="removed redundant parentheses" />
+    <MESSAGE value="learned how to append data to other files" />
+    <MESSAGE value="learned how to overwrite the data in other files" />
+    <MESSAGE value="learned how to create new files with Python" />
+    <option name="LAST_COMMIT_MESSAGE" value="learned how to create new files with Python" />
   </component>
 </project>
