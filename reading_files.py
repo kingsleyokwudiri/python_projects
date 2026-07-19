@@ -1,5 +1,5 @@
-employee_file = open("employees", "a")
-# "r" for read, "a" for append
+employee_file = open("employees", "w")
+# "r" for read, "a" for append, "w" for write
 # .read() displays all the information in the file
 # .readline() displays only a single line
 # .readlines() displays all the information as a list
