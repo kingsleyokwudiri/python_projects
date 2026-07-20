@@ -1,6 +1,6 @@
 # My Python Learning Journey 🐍
 
-Welcome to my repository! This is a collection of Python scripts, exercises, and small projects that I built while learning how to code.
+Welcome to my Python learning repository, a collection of beginner-friendly scripts, exercises, and mini-projects designed to build confidence with core Python concepts. This space reflects my progress as I explore variables, control flow, functions, data structures, file handling, and simple games while developing practical coding skills.
 
 ## 🚀 What's Inside?
 
