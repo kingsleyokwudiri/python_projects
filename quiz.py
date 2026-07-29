@@ -19,7 +19,7 @@ def run_test(questions):
         try:
             test = int(input("Type 1 to take your test: "))
         except ValueError:
-            print("Type 1 to take your test!")
+            print("Press 1 to take your test!")
             continue
 
         if test == 1:
@@ -41,7 +41,7 @@ def run_test(questions):
         else:
             break
 
-        try_again = input("Do you want to play again? (yes/no): ").lower()
+        try_again = input("Do you want to try again? (yes/no): ").lower()
 
     print("Closing...")
 
