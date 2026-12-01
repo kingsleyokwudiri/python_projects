@@ -1,13 +1,10 @@
 import numpy as np
 
-array = np.array([[["A", "B", "C"], ["D", "E", "F"], ["G", "H", "I"]],
-                  [["J", "K", "L"], ["M", "N", "O"], ["P", "Q", "R"]],
-                  [["S", "T", "U"], ["V", "W", "X"], ["Y", "Z", "_"]]])
+array = np.array([[1, 2, 3, 4], 
+                  [5, 6, 7, 8], 
+                  [9, 10, 11, 12], 
+                  [13, 14, 15, 16]])
 
-#  shows the depth, the no of rows and columns
-print(array.shape)
-# multidimensional indexing
-print(array[0, 1, 1])
-
-word = array[0, 0, 1] + array[0, 0, 0] + array[0, 1, 0]
-print(word)
+# the ending index is exclusive
+# array[start:end:step]
+print(array[0:4:2]) 
