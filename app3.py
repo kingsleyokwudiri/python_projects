@@ -10,11 +10,11 @@ print(pow(88, 2))
 print(max(88, 2))
 # Returns the smaller of the 2 numbers
 print(min(88, 2))
-# Rounds up a decimal to the nearest whole number
+# Rounds a decimal to the nearest whole number
 print(round(78.6))
-# Returns the highest number between two numbers in a decimal
+# Returns the largest whole number less than or equal to the value
 print(floor(55.9))
-# Rounds up the decimal number
+# Returns the smallest whole number greater than or equal to the value
 print(ceil(55.1))
 # Returns the square root of the number
 print(sqrt(144))

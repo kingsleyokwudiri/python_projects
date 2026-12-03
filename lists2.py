@@ -4,7 +4,7 @@ friends = ["Kevin", "Karen", "Jim", "Oscar", "Toby"]
 friends.extend(lucky_number)
 # Places the object at the index position
 friends.insert(2, "Mike")
-friends2 = friends.copy
+friends2 = friends.copy()
 print(friends2)
 
 # Removes the last data in the variable

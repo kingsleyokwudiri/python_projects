@@ -9,6 +9,9 @@ monthConversions = {
     "Aug": "August",
     "Sep": "September",
     "Oct": "October",
-
-
+    "Nov": "November",
+    "Dec": "December",
 }
+
+print(monthConversions["Jan"])
+print(monthConversions["Dec"])

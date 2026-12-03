@@ -25,7 +25,7 @@ def run_test(questions):
         if test == 1:
             score = 0
             for question in questions:
-                answer = input(question.prompt)
+                answer = input(question.prompt).strip().lower()
                 if answer == question.answer:
                     score += 1
 
