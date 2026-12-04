@@ -8,3 +8,7 @@ array = np.array([[1, 2, 3, 4],
 # the ending index is exclusive
 # array[start:end:step]
 print(array[0:4:2]) 
+# returns the first 3 columns among all rows
+print(array[:, 0:3])
+# returns the columns after the first one in steps of 2 across all rows
+print(array[:, 1::2])
