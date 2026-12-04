@@ -12,3 +12,5 @@ print(array[0:4:2])
 print(array[:, 0:3])
 # returns the columns after the first one in steps of 2 across all rows
 print(array[:, 1::2])
+# returns the first 2 columns across the first 2 rows
+print(array[0:2, 0:2])
