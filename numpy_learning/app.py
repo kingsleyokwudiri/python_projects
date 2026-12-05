@@ -1,10 +1,19 @@
+from itertools import tee
+
 import numpy as np
 
-array = np.array([[1, 2, 3, 4, 5], [6, 7, 8, 9, 10]])
-# sums the rows
-print(np.sum(array, axis=1))
-# sums the columns
-print(np.sum(array, axis=0))
+ages = np.array([[21, 17, 19, 20, 16, 20, 18, 65], 
+                 [39, 22, 15, 99, 18, 19, 20, 21]])
+
+teenagers = ages[ages < 18]
+adults = ages[(ages >=18) & (ages < 65)]
+evens = ages[ages % 2 == 0]
+
+
+print(teenagers)
+print(adults)
+print(evens)
+
 
 
 
