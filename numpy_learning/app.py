@@ -1,15 +1,10 @@
 import numpy as np
 rng = np.random.default_rng()
 
-array = np.array([1, 2, 3, 4, 5])
-rng.shuffle(array)
+fruits = np.array(["apple", "orange", "coconut", "pineapple"])
+fruit = rng.choice(fruits, 3)
 
-
-print(array)
-
-
-
-
+print(fruit)
 
 
 
