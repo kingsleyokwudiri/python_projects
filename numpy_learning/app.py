@@ -1,7 +1,11 @@
 import numpy as np
-# uniform means uniform distribution
-np.random.seed(1)
-print(np.random.uniform(-1, 1, 2))
+rng = np.random.default_rng()
+
+array = np.array([1, 2, 3, 4, 5])
+rng.shuffle(array)
+
+
+print(array)
 
 
 
