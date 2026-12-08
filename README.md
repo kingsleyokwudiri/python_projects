@@ -47,11 +47,11 @@ Welcome to my Python learning repository. This project contains beginner-friendl
 
 ### Files and data
 - `reading_files.py` - reading text files
-- `employees`, `employees1.txt` - sample employee data
-- `pygame_games/` - Pygame experiments (currently `game1.py`)
+- `employees` - sample employee data
+- `pygame_games/` - Pygame games (currently `game1.py`, a small 2D movement-and-collision demo)
 
 ### NumPy practice
-- `numpy_learning/app.py` - array creation, dimensions, shape, multidimensional indexing, and slicing
+- `numpy_learning/app.py` - creating an array and randomly selecting items with NumPy's `Generator`
 
 ## 📖 What I Learned
 
@@ -61,28 +61,33 @@ Welcome to my Python learning repository. This project contains beginner-friendl
 - **Functions:** Writing reusable code blocks and returning values.
 - **File Handling:** Reading from and writing to text files.
 - **Classes and Objects:** Creating classes and using inheritance.
-- **NumPy:** Creating arrays and selecting data with indexing and slicing.
+- **NumPy:** Creating arrays and making random selections with `np.random.default_rng()`.
 
 ## ⚙️ How to Run
 
 1. Install Python 3 if it is not already installed.
 2. Open this folder in your editor or terminal.
-3. Run a script with:
+3. Install the optional dependencies (NumPy and Pygame) if you want to run those examples:
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. Run a script with:
    ```bash
    python script_name.py
    ```
-4. For example:
+   On Windows, if `python` is not on your `PATH`, use the Python launcher instead:
    ```bash
-   python guessing.py
+   py script_name.py
    ```
-5. Run file-reading examples from the repository root so `employees` can be found:
+5. For example:
    ```bash
-   python reading_files.py
+   py guessing.py
    ```
-6. Install NumPy or Pygame only if you want to run those examples:
+6. Run file-reading examples from the repository root so `employees` can be found:
    ```bash
-   pip install numpy pygame
+   py reading_files.py
    ```
+7. Interactive programs guard their entry point with `if __name__ == "__main__":`, so they only run when executed directly and are safe to import from other scripts.
 
 ## 💡 Tips
 

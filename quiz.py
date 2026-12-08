@@ -46,4 +46,5 @@ def run_test(questions):
     print("Closing...")
 
 
-run_test(questions)
+if __name__ == "__main__":
+    run_test(questions)
